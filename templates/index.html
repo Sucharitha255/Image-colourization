@@ -1,0 +1,31 @@
+<html>
+
+<head>
+<title>AI Image Colorizer</title>
+</head>
+
+<body>
+
+<h2>Upload a Black & White Image</h2>
+
+<form method="POST" enctype="multipart/form-data">
+
+<input type="file" name="image">
+
+<button type="submit">Colorize</button>
+
+</form>
+
+{% if input_image %}
+
+<h3>Original Image</h3>
+<img src="{{input_image}}" width="300">
+
+<h3>Colorized Image</h3>
+<img src="{{output_image}}" width="300">
+
+{% endif %}
+
+</body>
+
+</html>
